@@ -13,11 +13,11 @@ I'm an IT professional who loves to make life easier by automation as much as po
 ## Latest blog posts :pencil:
 
 <!-- BLOG-POST-LIST:START -->
-- [How to test Bicep and deploy it with deployment stacks](https://www.idontlikeai.dev/how-to-test-bicep-and-deploy-it-with-deployment-stacks/)
 - [How to roll out ABAC on Databricks views as a platform team](https://www.idontlikeai.dev/how-to-roll-out-abac-on-databricks-views-as-a-platform-team/)
 - [How to replace your Databricks Git proxy cluster with Serverless Private Git](https://www.idontlikeai.dev/how-to-replace-your-databricks-git-proxy-cluster-with-serverless-private-git/)
 - [How I watch the Azure Databricks documentation with git, two models and Azure Pipelines](https://www.idontlikeai.dev/how-i-watch-the-azure-databricks-documentation-with-git-two-models-and-azure-pipelines/)
 - [A first look at OCI registry discovery in Microsoft DSC](https://www.idontlikeai.dev/a-first-look-at-oci-registry-discovery-in-microsoft-dsc/)
+- [How Microsoft DSC learned to package your configurations as resources](https://www.idontlikeai.dev/how-microsoft-dsc-learned-to-package-your-configurations-as-resources/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Books :books:
